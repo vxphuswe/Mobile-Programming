@@ -17,7 +17,7 @@
 | **UI Framework** | Jetpack Compose (Kotlin) |
 | **Database** | Room (SQLite) – `contact_database` / bảng `contacts` |
 | **GitHub** | https://github.com/vxphuswe/Mobile-Programming/tree/main/Lab05-Contact-App |
-| **Video demo** | `3:38` · 1080p (`Lab5.2_VoXuanPhu_24090006.mp4` – *dán link Drive/YouTube sau khi upload*) |
+| **Video demo** | [▶ Xem video demo (3:38 · 1080p)](https://github.com/vxphuswe/Mobile-Programming/blob/main/Lab05-Contact-App/demo/Lab5.2_VoXuanPhu_24090006.mp4) |
 
 **Contact App V2** là ứng dụng quản lý danh bạ 4 màn hình (**Main – Detail – Add – Edit**), xây dựng bằng **Jetpack Compose + Material 3**, áp dụng kiến trúc **MVVM** với **Room**, **DAO**, **Repository**, **LiveData** và **ViewModel**, tích hợp chụp ảnh đại diện lưu trữ lâu dài qua **FileProvider** và **Camera API (Activity Result)**.
 
@@ -218,7 +218,7 @@ Language: Kotlin
 Completed tasks: Task 1–7 (Flow, Room Entity/DB, DAO CRUD, MVVM/LiveData, Camera FileProvider, Search/Validation/Intents, Extensions)
 Additional features: 1. Favorites  2. Groups  3. Sorting  4. Dark Mode  5. Gallery Avatar  6. Duplicate Detection & Statistics
 GitHub repository: https://github.com/vxphuswe/Mobile-Programming/tree/main/Lab05-Contact-App
-Demo video: <link YouTube/Drive>
+Demo video: https://github.com/vxphuswe/Mobile-Programming/blob/main/Lab05-Contact-App/demo/Lab5.2_VoXuanPhu_24090006.mp4
 ```
 
 ---

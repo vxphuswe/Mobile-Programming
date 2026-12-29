@@ -27,6 +27,7 @@ web-build/
 *.apk
 *.aab
 *.mp4
+!Lab05-Contact-App/demo/*.mp4
 *.mov
 *.hprof
 
