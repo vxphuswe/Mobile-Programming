@@ -1,0 +1,35 @@
+# Android & Gradle
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+.kotlin/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+ephemeral/
+
+# React Native / Expo / Node
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+
+# Binaries & Large Media
+*.apk
+*.aab
+*.mp4
+*.mov
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
